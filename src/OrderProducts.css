@@ -1,0 +1,195 @@
+/* ================= CONTAINER ================= */
+
+.order-container {
+  padding: 40px 60px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.order-container h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ================= EMPTY MESSAGE ================= */
+
+.empty-msg {
+  font-size: 18px;
+  color: #777;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ================= ORDER LIST ================= */
+
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ================= ORDER CARD ================= */
+
+.order-card {
+  display: flex;
+  gap: 20px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  transition: 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.order-card img {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fafafa;
+  padding: 10px;
+}
+
+/* ================= ORDER INFO ================= */
+
+.order-info {
+  flex: 1;
+}
+
+.order-info h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.order-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ================= REMOVE BUTTON ================= */
+
+.remove-btn {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  background: #f44336;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: #d32f2f;
+  transform: translateY(-2px);
+}
+
+/* ================= SUMMARY SECTION ================= */
+
+.order-summary {
+  margin-top: 30px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.order-summary h3 {
+  margin: 8px 0;
+  font-weight: 500;
+  color: #444;
+}
+
+.order-summary h2 {
+  margin: 15px 0;
+  color: #ff9800;
+  font-weight: bold;
+}
+
+/* ================= CHECKOUT BUTTON ================= */
+
+.checkout-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+/* ================= TOP BUTTON ================= */
+
+.order-container > button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  background: #2196f3;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.order-container > button:hover {
+  background: #1976d2;
+  transform: translateY(-2px);
+}
+
+/* ================= BACK BUTTON ================= */
+
+.back-btn {
+  margin-top: 30px;
+  padding: 8px 18px;
+  border-radius: 25px;
+  border: none;
+  background: #9e9e9e;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #757575;
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .order-container {
+    padding: 20px;
+  }
+
+  .order-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .order-card img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .order-summary {
+    text-align: center;
+  }
+
+  .checkout-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,100 @@
+.orders-container {
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.orders-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+  color: #333;
+}
+
+.no-orders {
+  text-align: center;
+  font-size: 18px;
+  color: gray;
+}
+
+.order-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+}
+
+.order-date {
+  font-size: 13px;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.bill-section h4,
+.bill-section h3 {
+  margin: 5px 0;
+}
+
+.order-status {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.order-status span {
+  color: green;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.step {
+  text-align: center;
+  flex: 1;
+}
+
+.step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #ccc;
+  color: white;
+  line-height: 32px;
+  margin: 0 auto 5px;
+  font-weight: bold;
+}
+
+.step-circle.active {
+  background: green;
+}
+
+.products-section {
+  margin-top: 15px;
+}
+
+.products-section p {
+  margin-left: 10px;
+}
+
+.delete-btn {
+  margin-top: 15px;
+  padding: 8px 14px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}

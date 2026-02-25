@@ -1,0 +1,148 @@
+/* ================= DASHBOARD CONTAINER ================= */
+
+.dashboard-container {
+  padding: 40px 60px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+/* ================= TITLE ================= */
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* ================= EMPTY TEXT ================= */
+
+.empty-text {
+  font-size: 18px;
+  color: #777;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ================= ORDER CARD ================= */
+
+.order-card {
+  background: #ffffff;
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= ORDER HEADER ================= */
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.customer-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.order-status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #ff9800;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ================= BILL SECTION ================= */
+
+.bill-section {
+  background: #fafafa;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.bill-section p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.total-amount {
+  font-weight: bold;
+  color: #ff9800;
+  font-size: 16px;
+}
+
+/* ================= PROCESS BUTTON ================= */
+
+.process-btn {
+  margin-bottom: 15px;
+  padding: 8px 18px;
+  border-radius: 25px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.process-btn:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+/* ================= PRODUCT LIST ================= */
+
+.product-list {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.product-list strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.product-item {
+  font-size: 14px;
+  color: #555;
+  padding: 3px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 20px;
+  }
+
+  .dashboard-title {
+    font-size: 22px;
+  }
+
+  .order-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .process-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

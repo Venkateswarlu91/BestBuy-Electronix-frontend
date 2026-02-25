@@ -1,0 +1,40 @@
+.addproduct-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  font-family: Georgia, serif;
+  background: white;
+}
+
+.addproduct-title {
+  text-align: center;
+  color: #0f5c4f;
+  margin-bottom: 25px;
+}
+
+.addproduct-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.addproduct-btn {
+  width: 100%;
+  padding: 12px;
+  background: #0f5c4f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.addproduct-btn:hover {
+  background: #09453c;
+}

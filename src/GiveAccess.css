@@ -1,0 +1,44 @@
+.access-modal {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.access-modal h2 {
+  margin-bottom: 20px;
+  color: #ff9800;
+}
+
+.access-modal input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.access-modal button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.access-modal button:hover {
+  background: #e68900;
+}
+
+.hint-text {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #777;
+}
